@@ -1,0 +1,5 @@
+Customer Personality Analysis is a Data Analytics project that aims to understand customer behaviour, preferences, demographics,and purchasing patterns.
+The project uses the Marketing Campaign dataset to analyze customer income, age, education, marital status, product spending, shopping channels, and marketing campaign responses.
+Python and Pandas are used for data cleaning and preprocessing, while Power BI is used to create interactive dashboards and visualizations.
+The main goal of this project is to identify valuable customer segments, understand purchasing behaviour, evaluate marketing campaign performance, and generate meaningful business insights.
+These insights help businesses develop effective marketing strategies, improve customer satisfaction, increase sales, and make data-driven decisions.
